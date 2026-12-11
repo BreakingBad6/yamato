@@ -1,0 +1,10 @@
+[package]
+name = "yamato-core"
+version.workspace = true
+edition.workspace = true
+description = "yamato core library: agent protocol, ELF parsing, cpio, QEMU command line"
+[dependencies]
+base64.workspace = true
+serde.workspace = true
+[dev-dependencies]
+serde_json.workspace = true

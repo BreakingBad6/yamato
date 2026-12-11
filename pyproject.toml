@@ -1,0 +1,15 @@
+[build-system]
+requires = ["maturin>=1.5,<2"]
+build-backend = "maturin"
+[project]
+name = "yamato"
+version = "0.1.0"
+description = "yamato: firmware emulation workbench for firmware reverse engineering"
+requires-python = ">=3.11"
+dependencies = ["pyyaml"]
+[project.scripts]
+yamato = "yamato.cli:main"
+[tool.maturin]
+manifest-path = "rust/yamato-py/Cargo.toml"
+python-source = "."
+module-name = "yamato._core"

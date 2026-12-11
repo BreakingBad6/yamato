@@ -1,0 +1,13 @@
+[package]
+name = "yamato-py"
+version.workspace = true
+edition.workspace = true
+description = "the yamato Python extension: yamato._core"
+[lib]
+name = "_core"
+crate-type = ["cdylib"]
+[dependencies]
+pyo3 = { version = "0.23", features = ["extension-module"] }
+base64.workspace = true
+serde_json.workspace = true
+yamato-core = { path = "../yamato-core" }

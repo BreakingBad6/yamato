@@ -1,0 +1,5 @@
+_YAMATO_HOME="${YAMATO_HOME:-$HOME/yamato-data}"
+export RUSTUP_HOME="$_YAMATO_HOME/rustup"
+export CARGO_HOME="$_YAMATO_HOME/cargo"
+export CARGO_TARGET_DIR="$_YAMATO_HOME/build/cargo-target"
+export PATH="$CARGO_HOME/bin:$_YAMATO_HOME/bin:$PATH"

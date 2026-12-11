@@ -1,0 +1,13 @@
+[package]
+name = "yamato-emu"
+version.workspace = true
+edition.workspace = true
+description = "the yamato emulation supervisor: QEMU, serial console, monitor channel and the link to the guest agent"
+[[bin]]
+name = "yamato-emu"
+path = "src/main.rs"
+[dependencies]
+yamato-core = { path = "../yamato-core" }
+base64.workspace = true
+libc.workspace = true
+serde_json.workspace = true

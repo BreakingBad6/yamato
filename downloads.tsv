@@ -1,0 +1,16 @@
+# yamato offline download manifest
+# tab separated: filename <TAB> url <TAB> purpose
+# put the files into the downloads/ directory next to this file; bootstrap.sh takes them from there and downloads only what is missing.
+linux-6.12.121.tar.xz	https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.121.tar.xz	kernel
+arm-linux-musleabi-cross.tgz	https://more.musl.cc/11.2.1/x86_64-linux-musl/arm-linux-musleabi-cross.tgz	toolchain
+mipsel-linux-musl-cross.tgz	https://more.musl.cc/11.2.1/x86_64-linux-musl/mipsel-linux-musl-cross.tgz	toolchain
+mips-linux-musl-cross.tgz	https://more.musl.cc/11.2.1/x86_64-linux-musl/mips-linux-musl-cross.tgz	toolchain
+busybox-1_36_1.tar.bz2	https://busybox.net/downloads/busybox-1_36_1.tar.bz2	guest
+strace-6.12.tar.xz	https://strace.io/files/6.12/strace-6.12.tar.xz	guest
+gdb-15.2.tar.xz	https://ftp.gnu.org/gnu/gdb/gdb-15.2.tar.xz	guest
+sasquatch_1.0_amd64.deb	https://github.com/onekey-sec/sasquatch/releases/download/sasquatch-v4.5.1-6/sasquatch_1.0_amd64.deb	extract
+socat-1.8.0.0.tar.gz	http://www.dest-unreach.org/socat/download/socat-1.8.0.0.tar.gz	guest-optional
+# three firmware samples, covering armel, mipseb and mipsel
+DIR-868L_fw_revB_2-05b02_eu_multi_20161117.zip	https://github.com/pr0v3rbs/FirmAE/releases/download/v1.0/DIR-868L_fw_revB_2-05b02_eu_multi_20161117.zip	sample
+Archer C7_V5_1.3.1 Build 20260821.zip	https://static.tp-link.com/upload/firmware/2026/202611/20261103/Archer%20C7_V5_1.3.1%20Build%2020260821.zip	sample
+FW_RT_N66U_300438252747.zip	https://www.asus.com/supportonly/rt-n66u/helpdesk_download/	sample

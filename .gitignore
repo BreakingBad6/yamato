@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+yamato/_core*.so
+yamato/_core*.pyd
+rust/target/
+downloads/
